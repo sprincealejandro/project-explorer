@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Explorer</title>
+    <link rel = "stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Project Explorer</h1>
+        <p id="project-stats"></p>
+
+        <form id="project-form">
+            <input type="text" id="project-name" placeholder="Project Name" aria-label="Project Name">
+            <input type="text" id="project-language" placeholder="Programming Language" aria-label="Programming Language">
+            <button type="submit">Add Project</button>
+        </form>
+
+        <input type="text" id="search" aria-label="Search projects" placeholder="Search projects...">
+
+        <p id="search-output"></p>
+        
+        <label for="sort-project">Sort projects by:</label>
+        <select id="sort-project">
+            <option value="default">Default</option>
+            <option value="name-asc">Name (A-Z)</option>
+            <option value="name-desc">Name (Z-A)</option>
+        </select>
+
+        <label for="status-filter">Filter by:</label>
+        <select id="status-filter">
+            <option value="all">All</option>
+            <option value="completed">Completed</option>
+            <option value="progress">In Progress</option>
+        </select>
+
+        <div id="results"></div>
+
+        <p id="selected-project"></p>
+    </div>
+</body>
+</html>
